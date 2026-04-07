@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import java.lang.String?>
+<?import java.net.URL?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.Pane?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.shape.Line?>
+<?import javafx.scene.text.Font?>
+<?import javafx.scene.text.Text?>
+
+<AnchorPane id="AnchorPane" fx:id="adpane" prefHeight="1050.0" prefWidth="1920.0" xmlns="http://javafx.com/javafx/24.0.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="admin.AdminscreenController">
+    <stylesheets>
+        <URL value="@adminscreen.css" />
+    </stylesheets>
+   <children>
+      <Pane layoutY="82.0" prefHeight="133.0" prefWidth="1920.0" styleClass="pane" stylesheets="@adminscreen.css" AnchorPane.bottomAnchor="917.0" AnchorPane.leftAnchor="0.0" AnchorPane.rightAnchor="0.0" AnchorPane.topAnchor="0.0">
+         <children>
+            <Button fx:id="back" layoutX="1709.0" layoutY="46.0" mnemonicParsing="false" onAction="#back" styleClass="button2" stylesheets="@adminscreen.css" text="LOG OUT">
+               <font>
+                  <Font name="Times New Roman Bold" size="20.0" />
+               </font>
+            </Button>
+         </children></Pane>
+      <ImageView fitHeight="917.0" fitWidth="941.0" layoutX="978.0" layoutY="131.0" pickOnBounds="true">
+         <image>
+            <Image url="@WhatsApp%20Image%202025-06-24%20at%2011.04.28%20PM.jpeg" />
+         </image>
+      </ImageView>
+      <Text fill="WHITE" layoutX="165.0" layoutY="234.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Established &amp; Trusted" wrappingWidth="634.9369201660156">
+         <font>
+            <Font name="Times New Roman Bold" size="65.0" />
+         </font>
+      </Text>
+      <Text fill="WHITE" layoutX="381.0" layoutY="326.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Pet Shop" wrappingWidth="204.536865234375">
+         <font>
+            <Font name="Times New Roman Bold" size="50.0" />
+         </font>
+      </Text>
+      <VBox layoutX="283.0" layoutY="470.0" prefHeight="200.0" prefWidth="390.0" spacing="150.0">
+         <children>
+            <Button fx:id="catbtn" mnemonicParsing="false" onAction="#catbtn" prefHeight="67.0" prefWidth="386.0" stylesheets="@adminscreen.css" text="CATEGORY">
+               <font>
+                  <Font name="Times New Roman Bold" size="30.0" />
+               </font>
+            </Button>
+            <Button fx:id="subbtn" mnemonicParsing="false" onAction="#subbtn" prefHeight="67.0" prefWidth="386.0" stylesheets="@adminscreen.css" text="SUB CATEGORY">
+               <font>
+                  <Font name="Times New Roman Bold" size="30.0" />
+               </font>
+            </Button>
+         </children>
+      </VBox>
+      <Line endX="255.5999755859375" layoutX="478.0" layoutY="409.0" startX="-242.00003051757812" stroke="WHITE" />
+      <Line endX="-201.50003051757812" endY="455.800048828125" layoutX="437.0" layoutY="425.0" startX="-201.50003051757812" startY="-16.5" stroke="WHITE" />
+      <Line endX="299.800048828125" endY="0.300048828125" layoutX="437.0" layoutY="881.0" startX="-202.00003051757812" startY="0.300048828125" stroke="WHITE" />
+      <Line endX="151.300048828125" endY="-40.0" layoutX="586.0" layoutY="452.0" startX="151.300048828125" startY="429.800048828125" stroke="WHITE" />
+   </children>
+   <styleClass>
+      <String fx:value="mainFxmlClass" />
+      <String fx:value="anchor" />
+   </styleClass>
+</AnchorPane>

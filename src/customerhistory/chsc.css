@@ -1,0 +1,24 @@
+/*
+ * Empty Stylesheet file.
+ */
+
+.mainFxmlClass {
+
+}
+.bac{
+    -fx-background-color : #385D6B;
+}
+.ineerpan{
+       -fx-background-color : gray;
+       -fx-border-radius : 20;
+           -fx-border-color : white;
+           -fx-border-width : 5;
+}
+
+.button1
+{
+    -fx-background-color: red; 
+       -fx-border-color: white;
+    -fx-border-radius: 30;
+    -fx-background-radius: 30;
+}

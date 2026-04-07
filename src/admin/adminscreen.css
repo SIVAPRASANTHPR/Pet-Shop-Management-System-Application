@@ -1,0 +1,24 @@
+.pane{
+    -fx-border-color: white;
+    -fx-border-width: 5;
+    -fx-background-color: #ff3333; 
+}
+.anchor{
+    -fx-background-color:#385D6B;
+}
+.button{
+    -fx-background-color: #66ff00;
+    -fx-border-radius: 20;
+    -fx-background-radius: 20;
+    -fx-border-color:white;
+    -fx-border-width: 5;
+    
+}
+.button2{
+    -fx-background-color: #66ffff;
+    -fx-border-radius: 20;
+    -fx-background-radius: 20;
+    -fx-border-color:white;
+    -fx-border-width: 5;
+    
+}

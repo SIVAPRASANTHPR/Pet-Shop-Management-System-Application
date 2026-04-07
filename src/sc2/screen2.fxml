@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.Pane?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.text.Font?>
+<?import javafx.scene.text.Text?>
+
+<VBox fx:id="panel2" maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="1080.0" prefWidth="1920.0" xmlns="http://javafx.com/javafx/24.0.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="sc2.Screen2Controller">
+   <children>
+      <HBox prefHeight="1080.0" prefWidth="1920.0" styleClass="hald" stylesheets="@css2.css">
+         <children>
+            <ImageView fitHeight="1080.0" fitWidth="960.0" pickOnBounds="true" preserveRatio="true">
+               <image>
+                  <Image url="@front%20img.jpg" />
+               </image>
+            </ImageView>
+            <Pane prefHeight="1080.0" prefWidth="1060.0">
+               <children>
+                  <Text fill="#ffe8e8" layoutX="121.0" layoutY="154.0" strokeType="OUTSIDE" strokeWidth="0.0" text="PR PIGEONS AND PETSHOP">
+                     <font>
+                        <Font name="Cambria Math" size="70.0" />
+                     </font>
+                  </Text>
+                  <TextField fx:id="usernametxt" layoutX="156.0" layoutY="373.0" prefHeight="70.0" prefWidth="651.0" styleClass="textfield" stylesheets="@css2.css" />
+                  <TextField fx:id="userpasstxt" layoutX="156.0" layoutY="622.0" prefHeight="70.0" prefWidth="651.0" styleClass="textfield" stylesheets="@css2.css" />
+                  <Text layoutX="158.0" layoutY="340.0" strokeType="OUTSIDE" strokeWidth="0.0" text="USER NAME">
+                     <font>
+                        <Font name="Times New Roman Bold Italic" size="31.0" />
+                     </font>
+                  </Text>
+                  <Text layoutX="173.0" layoutY="587.0" strokeType="OUTSIDE" strokeWidth="0.0" text="PASSWORD">
+                     <font>
+                        <Font name="Times New Roman Bold Italic" size="31.0" />
+                     </font>
+                  </Text>
+                  <ImageView fitHeight="56.0" fitWidth="53.0" layoutX="84.0" layoutY="624.0" pickOnBounds="true" preserveRatio="true">
+                     <image>
+                        <Image url="@lock-icon-11-removebg-preview.png" />
+                     </image>
+                  </ImageView>
+                  <ImageView fitHeight="54.0" fitWidth="50.0" layoutX="81.0" layoutY="380.0" pickOnBounds="true" preserveRatio="true">
+                     <image>
+                        <Image url="@1-removebg-preview.png" />
+                     </image>
+                  </ImageView>
+                  <Button fx:id="userloginbtn" layoutX="697.0" layoutY="817.0" mnemonicParsing="false" onAction="#loginclicked" styleClass="login" stylesheets="@css2.css" text="LOGIN">
+                     <font>
+                        <Font name="Times New Roman Bold Italic" size="24.0" />
+                     </font>
+                  </Button>
+               </children>
+            </Pane>
+         </children>
+      </HBox>
+      <VBox prefHeight="200.0" prefWidth="100.0" />
+   </children>
+</VBox>

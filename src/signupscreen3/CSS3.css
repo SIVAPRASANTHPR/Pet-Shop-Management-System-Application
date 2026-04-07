@@ -1,0 +1,24 @@
+.newuser{
+    
+    -fx-border-color: black;
+    -fx-border-radius: 40;
+ -fx-background-radius: 40;
+ 
+}
+
+.pan{
+    -fx-background-color: darkgreen;
+       -fx-text-fill: white;
+     
+         ;
+}
+.textback
+{
+    -fx-text-fill: black;
+    -fx-background-color: greenyellow;
+    -fx-border-color: black;
+    -fx-border-radius: 30;
+ -fx-background-radius: 30;
+   }
+   
+   

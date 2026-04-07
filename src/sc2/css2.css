@@ -1,0 +1,26 @@
+
+
+.hald{
+    -fx-background-color: #385D6B;
+    
+}
+.image{
+    -fx-background-color: white;
+}
+
+.textfield{
+    
+    -fx-border-color: black;
+    -fx-border-radius: 40;
+ -fx-background-radius: 40;
+ 
+ 
+}
+
+.login{
+    -fx-background-color: greenyellow;
+    -fx-border-color:black;
+    -fx-border-radius: 30;
+    -fx-background-radius: 30;
+    
+}

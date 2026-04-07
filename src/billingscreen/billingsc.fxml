@@ -1,0 +1,102 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.ComboBox?>
+<?import javafx.scene.control.TableColumn?>
+<?import javafx.scene.control.TableView?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.Pane?>
+<?import javafx.scene.text.Font?>
+<?import javafx.scene.text.Text?>
+
+<Pane fx:id="pan" maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="1080.0" prefWidth="1920.0" styleClass="bac" stylesheets="@billingsc.css" xmlns="http://javafx.com/javafx/24.0.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="billingscreen.BillingscController">
+   <children>
+      <Pane fx:id="combo" layoutX="67.0" layoutY="83.0" prefHeight="919.0" prefWidth="1800.0" styleClass="ineerpan" stylesheets="@billingsc.css">
+         <children>
+            <Text layoutX="95.0" layoutY="161.0" strokeType="OUTSIDE" strokeWidth="0.0" text="SEARCH" wrappingWidth="113.978515625">
+               <font>
+                  <Font size="26.0" />
+               </font>
+            </Text>
+            <TextField fx:id="search" layoutX="223.0" layoutY="133.0" prefHeight="33.0" prefWidth="170.0" />
+            <TableView fx:id="table" layoutX="62.0" layoutY="229.0" onMouseClicked="#tableclicked" prefHeight="647.0" prefWidth="839.0">
+              <columns>
+                <TableColumn fx:id="id" prefWidth="75.0" text="ID" />
+                <TableColumn fx:id="cat_name" prefWidth="121.60003662109375" text="CATEGORY NAME" />
+                  <TableColumn fx:id="sub_cat_name" prefWidth="149.5999755859375" text="SUB-CATEGORY NAME" />
+                  <TableColumn fx:id="quantity" prefWidth="90.39993286132812" text="QUANTITY" />
+                  <TableColumn fx:id="certificate" prefWidth="100.0" text="CERTIFICATE" />
+                  <TableColumn fx:id="details" prefWidth="100.0" text="DETAILS" />
+                  <TableColumn fx:id="price" prefWidth="100.0" text="PRICE" />
+                  <TableColumn fx:id="stock" prefWidth="100.0" text="STOCK" />
+              </columns>
+            </TableView>
+            <Button fx:id="add" layoutX="426.0" layoutY="137.0" mnemonicParsing="false" onAction="#addbtn" styleClass="buttonadd" stylesheets="@billingsc.css" text="ADD" />
+            <Button fx:id="billing" layoutX="1521.0" layoutY="834.0" mnemonicParsing="false" onAction="#billclicked" styleClass="buttonadd" stylesheets="@billingsc.css" text="BILLING" />
+            <TextField fx:id="date" layoutX="1317.0" layoutY="24.0" prefHeight="33.0" prefWidth="170.0" />
+            <TextField fx:id="time" layoutX="1586.0" layoutY="24.0" prefHeight="33.0" prefWidth="170.0" />
+            <TableView fx:id="billtable" layoutX="1068.0" layoutY="230.0" prefHeight="324.0" prefWidth="634.0">
+               <columns>
+                  <TableColumn fx:id="cn" prefWidth="121.60003662109375" text="CATEGORY NAME" />
+                  <TableColumn fx:id="scn" prefWidth="149.5999755859375" text="SUB-CATEGORY NAME" />
+                  <TableColumn fx:id="c" prefWidth="100.0" text="CERTIFICATE" />
+                  <TableColumn fx:id="d" prefWidth="181.600341796875" text="DETAILS" />
+                  <TableColumn fx:id="p" prefWidth="79.999755859375" text="PRICE" />
+               </columns>
+            </TableView>
+            <TextField fx:id="cusname" layoutX="1113.0" layoutY="163.0" />
+            <TextField fx:id="cus_no" layoutX="1317.0" layoutY="161.0" />
+            <Button fx:id="addside" layoutX="1517.0" layoutY="144.0" mnemonicParsing="false" onAction="#addcus" prefHeight="39.0" prefWidth="44.0" styleClass="buttonadd" stylesheets="@billingsc.css" text="+" />
+            <Button fx:id="clearbill" layoutX="1663.0" layoutY="832.0" mnemonicParsing="false" onAction="#clearbillclicked" styleClass="buttonbacj" stylesheets="@billingsc.css" text="CLEAR BILL" textFill="#f4f1f1">
+               <font>
+                  <Font name="System Bold Italic" size="12.0" />
+               </font></Button>
+            
+            <TextField fx:id="subtotal" layoutX="1453.0" layoutY="592.0" />
+            <TextField fx:id="discount" layoutX="1455.0" layoutY="645.0" />
+            <TextField fx:id="gst" layoutX="1458.0" layoutY="698.0" />
+            <Text layoutX="1263.0" layoutY="618.0" strokeType="OUTSIDE" strokeWidth="0.0" text="SUB TOTAL">
+               <font>
+                  <Font size="18.0" />
+               </font>
+            </Text>
+            <Text layoutX="1325.0" layoutY="138.0" strokeType="OUTSIDE" strokeWidth="0.0" text="PHONENUMBER">
+               <font>
+                  <Font size="18.0" />
+               </font>
+            </Text>
+            <Text layoutX="1110.0" layoutY="140.0" strokeType="OUTSIDE" strokeWidth="0.0" text="CUSTOMER NAME">
+               <font>
+                  <Font size="18.0" />
+               </font>
+            </Text>
+            <Text layoutX="1270.0" layoutY="670.0" strokeType="OUTSIDE" strokeWidth="0.0" text="DISCOUNT">
+               <font>
+                  <Font size="18.0" />
+               </font>
+            </Text>
+            <Text layoutX="1275.0" layoutY="721.0" strokeType="OUTSIDE" strokeWidth="0.0" text="GST">
+               <font>
+                  <Font size="18.0" />
+               </font>
+            </Text>
+            <Text layoutX="1276.0" layoutY="771.0" strokeType="OUTSIDE" strokeWidth="0.0" text="GRAND TOTAL">
+               <font>
+                  <Font size="18.0" />
+               </font>
+            </Text>
+            <TextField fx:id="grand_total" layoutX="1459.0" layoutY="752.0" />
+            <Button fx:id="back" layoutX="858.0" layoutY="45.0" mnemonicParsing="false" onAction="#backclicked" prefHeight="28.0" prefWidth="75.0" styleClass="buttonbacj" stylesheets="@billingsc.css" text="back" textFill="#fcfbfb">
+               <font>
+                  <Font name="System Bold Italic" size="12.0" />
+               </font></Button>
+            <ComboBox fx:id="combo1" layoutX="1266.0" layoutY="827.0" prefWidth="150.0" />
+         </children>
+      </Pane>
+      <Text fill="#e2fa0d" layoutX="730.0" layoutY="56.0" strokeType="OUTSIDE" strokeWidth="0.0" text="BILLING SCREEN" wrappingWidth="403.9583740234375">
+         <font>
+            <Font name="System Bold" size="51.0" />
+         </font>
+      </Text>
+   </children>
+</Pane>

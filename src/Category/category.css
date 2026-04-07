@@ -1,0 +1,10 @@
+.anchor1{
+    -fx-background-color:#ff66ff;
+}
+.pane2{
+    -fx-border-radius:20;
+    -fx-background-color:#cccccc;
+    -fx-border-color:white;
+    -fx-border-width:5;
+    
+}

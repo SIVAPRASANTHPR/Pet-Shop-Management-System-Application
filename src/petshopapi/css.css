@@ -1,0 +1,36 @@
+.bannername{
+    -fx-border-color: black;
+    -fx-border-radius: 10;
+    -fx-background-color: black;
+    
+}
+
+.underbox {
+    -fx-border-color: black;
+    -fx-border-radius: 10;
+}
+
+.underbox1 {
+    -fx-border-color: black;
+    -fx-border-radius: 10;
+   
+}
+
+.underbox2 {
+    -fx-border-color: black;
+    -fx-border-radius: 10;
+}
+
+.login {
+    -fx-border-color: black;
+    -fx-border-radius: 10;
+    -fx-background-color: greenyellow;
+    
+}
+
+.signup{
+    -fx-border-color: black;
+    -fx-border-radius: 10;
+    -fx-background-color: red;
+    
+}

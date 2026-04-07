@@ -1,0 +1,27 @@
+.panelback{
+    -fx-background-color: #385D6B;
+}
+
+.button{
+    
+  -fx-background-color: FF1C1C;
+   -fx-border-color: black;
+    -fx-border-radius: 30;
+    -fx-background-radius: 30;
+    
+    
+}
+
+.button1
+{
+    -fx-background-color: #3CB52A; 
+       -fx-border-color: black;
+    -fx-border-radius: 30;
+    -fx-background-radius: 30;
+
+    
+}
+.pane{
+    -fx-border-color: white;
+    -fx-border-width: 5;
+}
